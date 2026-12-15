@@ -1,5 +1,7 @@
 # SauceDemo Web Test Automation Framework
 
+![Test report](report.png)
+
 UI test automation for the public demo shop https://www.saucedemo.com using
 **Python, Selenium WebDriver, Pytest and the Page Object Model (POM)**.
 
